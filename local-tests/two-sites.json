@@ -1,0 +1,22 @@
+{
+
+  "compare": "screenshots",
+  "sources": [
+    {
+      "host":        "https://barn2.com",
+      "concurrent":  5,
+      "delay":       1000,
+      "queryParams": false
+    },{
+      "host": "https://staging-barn2.kinsta.cloud",
+      "headers": {
+        "Authorization": "Bearer wXH0XzNiSTnXwpFKjsPz"
+      }
+    }
+  ],
+  "output": {
+    "path": "./results/barn2-com/collection.json",
+    "screenshots": "./results/barn2-com/screenshots/[pathname].[ext]",
+    "dom": "./results/barn2-com/pages/[pathname].[ext]"
+  }
+}
